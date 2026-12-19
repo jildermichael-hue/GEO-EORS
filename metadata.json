@@ -1,0 +1,6 @@
+{
+  "name": "GEO-EORS Perú",
+  "description": "Plataforma geoespacial interactiva para localizar, consultar y filtrar Empresas Operadoras de Residuos Sólidos (EO-RS) autorizadas por el MINAM en todo el territorio peruano.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
